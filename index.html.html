@@ -1,0 +1,241 @@
+<!DOCTYPE html> 
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Happy Anniversary Sayangku 🤍</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        color: #0b0202;
+        text-align: center;
+
+        /* Wallpaper mawar aesthetic transparan */
+        background-image: url('https://i.pinimg.com/736x/3d/a7/bd/3da7bd64fda39c2ca9b391d4b2666eb1.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        backdrop-filter: blur(5px);
+    }
+
+    /* Tombol musik */
+    #musicBtn {
+        position: fixed;
+        top: 15px;
+        right: 15px;
+        background: rgba(255, 170, 220, 0.7);
+        border: none;
+        padding: 10px 14px;
+        font-size: 20px;
+        border-radius: 50%;
+        cursor: pointer;
+        box-shadow: 0 3px 10px rgba(255, 120, 160, 0.4);
+        z-index: 9999;
+    }
+
+    /* Overlay biar teks lebih jelas */
+    .overlay {
+        background: rgba(255, 200, 240, 0.75);
+        padding: 20px;
+        border-radius: 20px;
+        width: 90%;
+        max-width: 900px;
+        margin: 30px auto;
+        box-shadow: 0 0 20px rgba(147, 42, 204, 0.4);
+        height: 85vh;
+        overflow-y: auto;
+    }
+
+    h1 {
+        font-size: 32px;
+        font-weight: 600;
+        animation: fadeDown 1.5s ease;
+        color: #441274;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 1.6;
+        margin-bottom: 18px;
+        animation: fade 1.5s ease;
+    }
+
+    /* Cute image */
+    .cute-pic {
+        width: 70%;
+        border-radius: 20px;
+        margin: 20px auto;
+        display: block;
+        box-shadow: 0 5px 15px rgba(255, 100, 150, 0.4);
+        opacity: 0.9;
+        animation: pop 1.3s ease;
+    }
+
+    /* Video styling */
+    video {
+        width: 80%;
+        margin: 20px auto;
+        border-radius: 20px;
+        display: block;
+        box-shadow: 0 5px 15px rgba(255, 120, 180, 0.4);
+        animation: pop 1.3s ease;
+    }
+
+    /* Floating Hearts */
+    .heart {
+        position: fixed;
+        color: #ff7ca8;
+        font-size: 22px;
+        animation: floatUp 6s linear infinite;
+        opacity: 0.85;
+    }
+
+    /* ANIMATIONS */
+    @keyframes floatUp {
+        0% {transform: translateY(0) scale(1);}
+        100% {transform: translateY(-700px) scale(1.8);}
+    }
+
+    @keyframes fade {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    @keyframes fadeDown {
+        from {opacity: 0; transform: translateY(-25px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes pop {
+        0% {transform: scale(0.8); opacity: 0;}
+        100% {transform: scale(1); opacity: 1;}
+    }
+</style>
+</head>
+
+<body>
+
+<!-- AUDIO MUSIK -->
+<audio id="bgmusic" loop>
+    <source src="audio_extracted.mp3" type="audio/mp3">
+</audio>
+
+<!-- TOMBOL MUSIK -->
+<button id="musicBtn">🔇</button>
+
+<!-- SCRIPT TOMBOL MUSIK -->
+<script>
+    const music = document.getElementById("bgmusic");
+    const btn = document.getElementById("musicBtn");
+    let isPlaying = false;
+
+    btn.addEventListener("click", function() {
+        if (!isPlaying) {
+            music.play();
+            isPlaying = true;
+            btn.innerHTML = "🔊";
+        } else {
+            music.pause();
+            isPlaying = false;
+            btn.innerHTML = "🔇";
+        }
+    });
+
+    // Floating hearts
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 95 + "vw";
+        heart.style.bottom = "-20px";
+        heart.style.fontSize = (20 + Math.random() * 20) + "px";
+        heart.style.animationDuration = (5 + Math.random() * 3) + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 8000);
+    }
+    setInterval(createHeart, 600);
+</script>
+
+<div class="overlay">
+
+    <h1> Nostalgia dulu xixi</h1>
+    <img src="chat.jpeg" class="cute-pic">
+    <h1>Happy 7th Month Anniversary Sayangku 🤍🌹</h1>
+
+    <p>Sayangku, cintaku, manisku…<br>
+    Selamat anniv kita yang ke-7 bulan yaaa 🤍<br>
+    Dan selamat juga untuk anniv ke-6 bulan yang kemarin sempat kelewat karena kita lagi banyak masalah. Meskipun tanggalnya terlewat, tapi cintaku ke kamu nggak pernah telat sedikitpun, Sayang.</p>
+
+    <p>Tujuh bulan bareng kamu—meski jauh, meski cuma ketemu lewat layar—rasanya tetap hangat banget.
+    Kadang lucu, kadang ngeselin, kadang bikin kangen sampai susah tidur… tapi semua itu justru bikin aku makin sayang.</p>
+
+    <p>Kamu tuh kayak wifi yang bagus:<br>
+    nggak kelihatan, tapi aku butuh kamu setiap hari 🤣💗<br>
+    Kalau sinyal kita kadang ngadat, ya wajar… namanya juga LDR, Sayang.
+    Tapi hati kita tetap terhubung, kuat banget, nggak pernah putus. 🫶</p>
+
+    <video autoplay loop muted playsinline>
+        <source src="vc.mp4" type="video/mp4">
+    </video>
+
+    <h2 style="color:#6d1fd4;">🌙 Kata Romantis dari Hatiku untuk Kamu</h2>
+
+    <p>Sayang, aku bangga banget sama kamu.  
+    Bener-bener bangga.  
+    Kamu tetap setia, tetap stay, tetap milih aku walaupun jarak itu kadang kejam.</p>
+
+    <p>Terima kasih ya atas semua sabarnya.  
+    Atas perhatian kecilmu yang kamu pikir biasa aja…  
+    Tapi buat aku itu berharga banget.</p>
+
+    <video autoplay loop muted playsinline>
+        <source src="jj.mp4" type="video/mp4">
+    </video>
+
+    <h2 style="color:#651bcd;">Kata Semangat untuk Hubungan Kita</h2>
+
+    <p>Sayang… kita pejuang LDR.  
+    Hubungan yang nggak semua orang bisa jalanin.  
+    Tapi kita bisa. Kita kuat. Kita hebat.</p>
+
+    <p>Kalau 7 bulan aja kita bisa setangguh ini,<br>
+    bayangin nanti 1 tahun… 2 tahun… 5 tahun…  
+    Kita pasti bisa lebih jauh lagi.</p>
+
+    <img src="roblok.png" class="cute-pic">
+
+    <h2 style="color:#5c1ed9;">Pujian untuk Kamu</h2>
+
+    <p>Kamu itu cowok yang luar biasa, Sayangku.  
+    Cowok yang aku banggakan, aku syukuri, dan aku jaga.</p>
+
+    <p>Aku sayang banget sama kamu.  
+    Sayang yang tulus.  
+    Sayang yang nggak pudar cuma karena kita jauh.</p>
+
+    <img src="love.jpeg" class="cute-pic">
+
+    <h2 style="color:#5c1ed9;">sedikit cerita dari aku ya</h2>
+
+    <p>Aku happy bangett bisa ketemu cowo yang bener2 tulus cinta dan sayang akuu, aku bener bener terima kasih sama Amin(bukan karna aku gamon) aku ga pernah nyesel ketemu dia karna kalo aku ga ketemu dia aku gabakal di sakitin sama dia dan bikin aku jadi frendly,, dgn cara dia sakiti aku yg uda bener2 setia dan tulus ke dia tapi malah di sia2 in gitu aja jujur itu sakit banget tapi dengan cara aku usaha buat lupain dia dan frendly ke cwo aku malah dapetin cwo yang lebih mengerti menghargai pasangan yang selalu mengusahkan aku yang bener2 sayang aku bukan karna ada hal yang dia incer atau manfaati aku aja,, aku jadi tauu kalo dunia itu masih baik sama,, setalah kejaidan aku kmrin aku sekarangg bahagiaaa bangett dapet cwo kayak kamuu yang selalu sabar yang baik yang cinta nya lebih bnyak dari aku,, yang ngajarin aku setia itu gabakal sia2, yang uda bisa balikin jati diri aku lagii,, yang uda bikin aku jadi percaya diri yang sllu support aku dan selalu ada buat aku,, jujur aku sedihh banget dan nyesal banget kemrin2 aku jahat ke kamuu, aku bnyak bohongin kamuu,, aku uda selingkuhin kamuu, tapii dgn kejadian itu aku jadi tauu ternyata kamu itu emang bener2 cinta akuu aku jadi tauu sabar nya kamu itu adalah anugerah buat aku,, aku jadi bisa buat setia ke kamu tanpa ragu lagi karna takut di kecewain,,aku baru peratama kali ini tenang banget pacaran krna apa? karna cuman sama kamu aku bakal percaya 100% klo kamu itu bakal setia dan gaakan khianatin aku, aku yakin kamu sayang </p>
+
+    <p>Banyak cerita yang telah kita buat ya walau bnyak cerita sedih yang gamau kita buat,, tapi dengan banyaknya cerita sedih dan happy itu malah bikin cerita kita utuh,, kita bisa tau cara buat jadi lebih baik karna kita uda tau mana yg jelek mana yg bagus,,maaap ya sayang kalo kmu ngerasa kalo aku engga ngasih kamu kasih sayang yang lebihh, atau kamu ngerasa kamu ga di anggep sama aku,, aku ituu sayang banget kamuu sayangg tapi maap mungkin dengan cara yg berbeda dri org lain yaa,, tapi aku bakal usaha buat nunjukkin rasa sayang aku ke kamu utuh bukan cuman setengah atau dikit yaa,, aku bakal kasih full kasih sayang ke kamuuu,, kamuu semangat terus yaa aku yakin kita bakal jadi yang terbaik di versi kita masing2, aku yakin kita bakal bisa sukses bareng2 dan bisa bnaggain orang tua dan keluarga kita yaa, kita semangat trus ya sayang demi masa depan kita berdua hehe</p>
+    
+    <p>Maap ya sayang aku selama ini kayak banyak nuntut kamu ini itu yang pdahal bukan mudah buat kamu lakuin itu,, tapi kamu selalu berusaha buat berubah demi akuu,, dan aku janji bakal usaha gabkal nuntut kamu lebih lagi kok sayangg,, aku bakal usaha buat ga berharap lebih ke kamu atau ngatur2 kamu cmn karna kepentingan aku sendiri yang malah bikin kamu susah atau hubungan kita hancur hehe,, aku juga harus bisa nerima kamu dan aku ga harus sllu mau bikin kamu jadi apa yang ak mau,, kamu udah banyak banget usaha buat aku happyy,, jadi aku juga hrus ngasih yang sama ke kamuu, kamu kalo ada yang kamu mau dari aku kamu bilang aja ya sayang atau aku ada salah kamu tegur aja ya sayangg kamu kasih tau yg benr itu gimana yaa jangan cuman diem aja ya sayangg. </p>
+
+    <p>KITA HARUS BUKTIIN JANJI KITA YANG DI AWAL yaa
+        "KITA SAMA-SAMA TERUS YA WALAU BADAI NYA GEDE, AKU YAKIN KALO KITA BERDUA BAKAL BISA LEWATIN ITU SEMUA".</p>
+
+        <video autoplay loop muted playsinline>
+        <source src="vt.mp4" type="video/mp4">
+    </video>
+
+    <h2 style="color:#651bcd;"> Semangat untuk Hubungan Kita</h2>
+
+    </div>
+
+</body>
+</html>
